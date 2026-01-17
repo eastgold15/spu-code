@@ -1,0 +1,75 @@
+import { Dictionary } from './types';
+
+export const INITIAL_DICTIONARY: Dictionary = {
+  category: [
+    { label: '单鞋', value: 'PM' },
+    { label: '凉鞋', value: 'SA' },
+    { label: '靴子', value: 'BT' },
+    { label: '穆勒', value: 'MU' },
+    { label: '乐福', value: 'LO' },
+    { label: '平底', value: 'FL' },
+    { label: '运动', value: 'SN' },
+    { label: '拖鞋', value: 'SL' },
+  ],
+  style: [
+    { label: '尖头', value: 'PT' },
+    { label: '圆头', value: 'RT' },
+    { label: '方头', value: 'SQ' },
+    { label: '一字带', value: 'AS' },
+    { label: '玛丽珍', value: 'MJ' },
+    { label: '侧空', value: 'DO' },
+    { label: 'T字带', value: 'TS' },
+    { label: '露趾', value: 'OT' },
+  ],
+  detail: [
+    { label: '基础', value: '00' },
+    { label: '水钻', value: '01' },
+    { label: '金属', value: '02' },
+    { label: '蝴蝶结', value: '03' },
+    { label: '镂空', value: '04' },
+    { label: '编织', value: '05' },
+  ],
+  material: [
+    { label: '羊皮', value: 'LS' },
+    { label: '牛皮', value: 'CH' },
+    { label: '织物', value: 'FB' },
+    { label: '漆皮', value: 'PA' },
+    { label: '绒面', value: 'SD' },
+    { label: '绸缎', value: 'SA' },
+  ],
+  heelHeight: [
+    { label: '平底', value: 'F' },
+    { label: '低跟', value: 'L' },
+    { label: '中跟', value: 'M' },
+    { label: '高跟', value: 'H' },
+    { label: '超高', value: 'X' },
+  ],
+  heelShape: [
+    { label: '细跟', value: 'S' },
+    { label: '粗跟', value: 'B' },
+    { label: '坡跟', value: 'W' },
+    { label: '猫跟', value: 'K' },
+    { label: '防水台', value: 'P' },
+    { label: '平底', value: 'F' },
+  ],
+  color: [
+    { label: '黑色', value: 'BK' },
+    { label: '白色', value: 'WT' },
+    { label: '米色', value: 'BE' },
+    { label: '红色', value: 'RD' },
+    { label: '金色', value: 'GD' },
+    { label: '银色', value: 'SV' },
+    { label: '粉色', value: 'PK' },
+    { label: '蓝色', value: 'BL' },
+  ],
+};
+
+export const ATTRIBUTE_LABELS: Record<string, string> = {
+  category: '分类 (Category)',
+  style: '款式 (Style)',
+  detail: '细节码 (Detail)',
+  material: '材质 (Material)',
+  heelHeight: '跟高 (Height)',
+  heelShape: '跟型 (Shape)',
+  color: '颜色 (Color)',
+};
